@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Creation</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return alert_msg();">
+Name:<input type="text" id="name"><br><br>
+gender:
+<input type="radio" name="gender" value="male">male
+<input type="radio" name="gender" value="female">female<br><br>
+Email:<input type="text" id="email"><br><br>
+Mobile Number:<input type="text" id="phone_number"><br><br>
+Password:<input type="password" id="password"><br><br>
+<input type="submit" value="Register">
+<form>
+<p id="demo"> welcome</p>
+<button onclick="changeText()">change Text</button><br><br>
+<script>
+function alert_msg() {
+
+ue;
+
+Name validation
+if (name == "") {
+alert("Enter your name");//
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+let mobile = document.getElementById("phone_number").value;
+let password = document.getElementById("password").val
+return false;
+}
+
+// Email validation
+if (email == "") {
+alert("Enter your email");
+return false;
+}
+
+let emailPattern = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,3}$/;
+if (!emailPattern.test(email)) {
+alert("Enter a valid email");
+return false;
+}
+
+// Mobile validation
+let mobilePattern = ^(?:\91|91|0)?[6-9]\d{9}$
+
+if (mobile == "") {
+alert("Enter the mobile number");
+return false;
+}
+
+if (!mobilePattern.test(mobile)) {
+alert("Enter a valid mobile number");
+return false;
+}
+let pass=document.getElementById("password).value;
+if(pass==""|| pass.length!=6)
+if (password == "") {
+alert("Enter your password");
+return false;
+}
+alert("You have entered all the details");
+return true;
+}
+function changeText(){
+document.getElementById("demo").style.color="red";
+document.getElementById("demo").style.fontsize="30px";
+document.gerElementById("demo").innerHTML="Welcome to computer technolgy";
+
+}
+</script>
+</body>
+</html>

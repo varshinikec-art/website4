@@ -1,0 +1,22 @@
+<html>
+<head>
+<style>
+   body{
+     background-colour:#afefa6;
+}
+h1{
+  color:#769581;
+  text-align;center;
+}
+p{
+ color:#343434;
+ font-family:arial;
+}
+</style>
+</head>
+<body>
+<h1>welcome students</h1>
+<p>this is internal css.</p>
+<a href="E:\varshini56\sample.html">my inline stylesheet</a>
+</body>
+</html>
